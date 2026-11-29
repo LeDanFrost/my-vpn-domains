@@ -255,6 +255,22 @@ webofcomics.top
 
 // Service
 
+// Visual Studio Code
+code.visualstudio.com
+marketplace.visualstudio.com
+*.gallery.vsassets.io
+*.gallerycdn.vsassets.io
+*.vscode-cdn.net
+*.vscode-unpkg.net
+vscode-sync.trafficmanager.net
+vscode-sync-insiders.trafficmanager.net
+vscode.download.prss.microsoft.com
+download.visualstudio.microsoft.com
+update.code.visualstudio.com
+vsmarketplacebadges.dev
+vscode.dev
+go.microsoft.com
+
 // Duolingo
 duolingo.com
 duolingo.cn
